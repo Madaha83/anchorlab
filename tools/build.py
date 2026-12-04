@@ -89,6 +89,7 @@ def header(active):
     for href, label, key in NAV:
         cur = ' aria-current="page"' if key == active else ""
         items.append(f'<li><a href="{href}"{cur}>{label}</a></li>')
+    items.append('<li><a href="https://lab.anchorlab.science">Members</a></li>')
     items.append('<li><a class="nav-cta" href="/join.html#apply">Apply</a></li>')
     return f"""<header class="site-header">
   <div class="wrap">
