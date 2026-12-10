@@ -22,6 +22,19 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
+# Research assistant profiles, published from the ANCHOR Lab Space. Proxied so they load from this site's
+# own address and the Content-Security-Policy above stays 'self' only.
+[[redirects]]
+  from = "/team.json"
+  to = "https://lab.anchorlab.science/api/team"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/team-photos/*"
+  to = "https://pkquwnfqxcwugtclvujd.supabase.co/storage/v1/object/public/profile-photos/:splat"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/apply"
   to = "/join#apply"

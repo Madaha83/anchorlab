@@ -343,7 +343,7 @@ write("research.html", research)
 
 # ───────────────────────── People ─────────────────────────
 people = head("People · ANCHOR Lab", "Meet the ANCHOR Lab team at URI's College of Business, led by Matthew D. Hanson, Ph.D., and learn how students can join.",
-              "people") + header("people") + f"""
+              "people", '\n<script src="/people.js" defer></script>') + header("people") + f"""
 <main id="main">
 <section class="page-intro">
   <div class="wrap">
@@ -364,6 +364,9 @@ people = head("People · ANCHOR Lab", "Meet the ANCHOR Lab team at URI's College
         <p><a href="{PERSONAL}">Personal website</a> &middot; <a href="{PERSONAL}/cv">CV</a> &middot; <a href="mailto:{EMAIL}">{EMAIL}</a></p>
       </div>
     </article>
+    <!-- Research assistant profiles: filled in by people.js from published Lab Space profiles (/team.json). -->
+    <div id="team-ras" hidden></div>
+    <div id="team-alumni" hidden></div>
     <div class="cohort">
       <h2>Join a future cohort</h2>
       <p>Our founding cohort is in place, and we&rsquo;ll add student researchers in later cohorts. Undergraduate and graduate students from any major are welcome to apply now, and no prior research experience is needed.</p>
