@@ -581,3 +581,5 @@ ul.skills { padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repe
 .person.no-photo { grid-template-columns: 1fr; }
 .person img.square { aspect-ratio: 1 / 1; }
 .person .pronouns { font-weight: 400; color: var(--ink-2); font-size: .8em; }
+
+.person .founding { display: inline-block; margin-left: .6rem; padding: .1rem .5rem; border-radius: 999px; border: 1px solid currentColor; font-size: .72em; letter-spacing: .04em; }

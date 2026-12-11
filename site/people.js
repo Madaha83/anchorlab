@@ -15,7 +15,11 @@
     var h = el('h3', null, p.name);
     if (p.pronouns) { var s = el('span', 'pronouns', ' (' + p.pronouns + ')'); h.appendChild(s); }
     d.appendChild(h);
-    if (p.role) d.appendChild(el('p', 'role', p.role));
+    if (p.role || p.founding) {
+      var r = el('p', 'role', p.role || '');
+      if (p.founding) { var f = el('span', 'founding', '\u2605 Founding member'); f.title = 'One of the lab\u2019s first research assistants (Fall 2026)'; r.appendChild(f); }
+      d.appendChild(r);
+    }
     if (p.bio) d.appendChild(el('p', null, p.bio));
     var links = (p.links || []).filter(function (u) { return /^https:\/\//i.test(u); });
     if (links.length || p.contact) {
